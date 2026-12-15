@@ -8,4 +8,4 @@
 
 **Навыки:** регрессионное тестирование, ретест, баг-репорты, отчёт о тестировании.
 
-**Результат:** (https://docs.google.com/document/d/1ACPVfRqYZX_Xwe-ilPHaUWqLQ7T7nhy0G2fiFDiL7O8/edit?tab=t.0) 
+**Результат:** https://docs.google.com/document/d/1ACPVfRqYZX_Xwe-ilPHaUWqLQ7T7nhy0G2fiFDiL7O8/edit?tab=t.0 
