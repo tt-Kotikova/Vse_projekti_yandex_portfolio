@@ -16,6 +16,7 @@
 2. Составила баг-репорты по результатам регрессионного тестирования — https://docs.google.com/spreadsheets/d/1P4Mvvno6C-QCpga_VTR6GbBdsCYdH7mtp0VQ7c7fA7Q/edit?gid=1186534874#gid=1186534874 
 
 Часть 2
+
 3. Изучила список багов, найденных другими тестировщиками, и провела ретест на тестовом стенде — https://docs.google.com/spreadsheets/d/1H2K2lznQEiQBngeyS6ZnG6okkkImUrMIB8EVC-AaPIo/edit?gid=379530441#gid=379530441 
 
 ## Инструменты
