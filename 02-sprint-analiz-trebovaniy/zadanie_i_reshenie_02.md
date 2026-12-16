@@ -11,11 +11,11 @@
 ## Решение
 Задание 1
 
-1. Изучила требования к Яндекс Маршрутам и создала mindmap: структурировала и декомпозировала всю информацию из требований — https://app.diagrams.net/#G1uA4BXJhZvGfe6PLEl5s545DbX3-t0aZf#%7B%22pageId%22%3A%22yT_KCta5yrqxYNbVUoRT%22%7D
+Изучила требования к Яндекс Маршрутам и создала mindmap: структурировала и декомпозировала всю информацию из требований — https://app.diagrams.net/#G1uA4BXJhZvGfe6PLEl5s545DbX3-t0aZf#%7B%22pageId%22%3A%22yT_KCta5yrqxYNbVUoRT%22%7D
 
 Задание 2
 
-2. Проанализировала требования к новой фиче и создала вторую mindmap: отобразила, как изменится функциональность приложения после добавления фичи — https://app.diagrams.net/#G1WeDuCYUhYeKNha1F_jMaM-E0vCXUS-Ye#%7B%22pageId%22%3A%22ROdyjQRPvqYDaQlvRVxX%22%7D
+Проанализировала требования к новой фиче и создала вторую mindmap: отобразила, как изменится функциональность приложения после добавления фичи — https://app.diagrams.net/#G1WeDuCYUhYeKNha1F_jMaM-E0vCXUS-Ye#%7B%22pageId%22%3A%22ROdyjQRPvqYDaQlvRVxX%22%7D
    
 Выявила серые зоны и составила запрос на уточнение — https://docs.google.com/document/d/1ACPVfRqYZX_Xwe-ilPHaUWqLQ7T7nhy0G2fiFDiL7O8/edit?tab=t.dq3r7z71t0c9 
 
