@@ -10,8 +10,8 @@
 ## Решение
 - Актуализировала mindmap в draw.io: дополнила разделы с такси по требованиям и макетам, новые блоки выделила другим цветом — https://app.diagrams.net/#G1BcxoDnM2NpzkKuRUBg1EJ9T4EYVdB3jH#%7B%22pageId%22%3A%22zypDJG54YFt11sIc1BUZ%22%7D
   
-- Подготовила таблицу принятия решений, провела тестирование форм «Добавление прав» и «Добавление карт» в Яндекс.Браузере (800×600) и Firefox (1920×1080), отметила PASSED / FAILED -  — https://docs.google.com/spreadsheets/d/1GCVnCxCW1k3xHqnOzA7lgW_JQExBiK0d--rDe2SLvNQ/edit?gid=2094518886#gid=2094518886 
-  завела баг-репорты - https://docs.google.com/spreadsheets/d/1scYr3Iw-_M18nqtuJO6_6ybLt-dx3ckIvVI86t2CPl8/edit?gid=1186534874#gid=1186534874
+- Подготовила таблицу принятия решений, провела тестирование форм «Добавление прав» и «Добавление карт» в Яндекс.Браузере (800×600) и Firefox (1920×1080), отметила PASSED / FAILED -  — https://docs.google.com/spreadsheets/d/1GCVnCxCW1k3xHqnOzA7lgW_JQExBiK0d--rDe2SLvNQ/edit?gid=2094518886#gid=2094518886
+    завела баг-репорты - https://docs.google.com/spreadsheets/d/1scYr3Iw-_M18nqtuJO6_6ybLt-dx3ckIvVI86t2CPl8/edit?gid=1186534874#gid=1186534874
   
 - Выделила КЭ и ГЗ для валидации полей формы «Добавление карт», протестировала в двух окружениях, отметила PASSED / FAILED - https://docs.google.com/spreadsheets/d/1s8PHQVNMvZQtte1EJE23Pb27t0_5h_BPhRg7ExarRmk/edit?gid=2010888140#gid=2010888140  
   завела баг-репорты - https://docs.google.com/spreadsheets/d/1scYr3Iw-_M18nqtuJO6_6ybLt-dx3ckIvVI86t2CPl8/edit?gid=1186534874#gid=1186534874
