@@ -59,7 +59,9 @@
 Общее количество не поддерживаемых тестов 4
 
 Завела баг-репорты по приоритетам:
+
 Желательный (тривиальный) - https://docs.google.com/spreadsheets/d/1EJS-dbAAwzH4fWp7J-wcz5A7szwBds7euumbRtfp1uc/edit?gid=1186534874#gid=1186534874 
+
 Стандартный (незначительный) - https://docs.google.com/spreadsheets/d/1EJS-dbAAwzH4fWp7J-wcz5A7szwBds7euumbRtfp1uc/edit?gid=1204768293#gid=1204768293 
 
 Задание 4
