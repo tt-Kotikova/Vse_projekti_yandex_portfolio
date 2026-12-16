@@ -41,11 +41,11 @@
 
 Сделала скриншоты из DevTools и Charles — https://drive.google.com/drive/folders/1YBZ0U9bLjhM1Fx1BU4rGTLkCCiGQGkh8 
 
-Завела баг-репорты — [https://docs.google.com/spreadsheets/d/1scYr3Iw-_M18nqtuJO6_6ybLt-dx3ckIvVI86t2CPl8/edit?gid=1186534874#gid=1186534874]
+Завела баг-репорты — https://docs.google.com/spreadsheets/d/1scYr3Iw-_M18nqtuJO6_6ybLt-dx3ckIvVI86t2CPl8/edit?gid=1186534874#gid=1186534874
 
 Задание 5
 
-Подготовила отчёт о проделанной работе с выводами о готовности продукта к релизу — (https://docs.google.com/document/d/1U_0H5z0JeIwljahQx89zbbJ2e-42OIi4QITvoSyDHE0/edit?tab=t.0)
+Подготовила отчёт о проделанной работе с выводами о готовности продукта к релизу — https://docs.google.com/document/d/1U_0H5z0JeIwljahQx89zbbJ2e-42OIi4QITvoSyDHE0/edit?tab=t.0
 
 ## Инструменты
 draw.io, DevTools, Charles, Google Таблицы, Google Документы, Яндекс.Браузер, Firefox.
