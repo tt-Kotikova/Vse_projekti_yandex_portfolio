@@ -16,9 +16,9 @@
 - Выделила КЭ и ГЗ для валидации полей формы «Добавление карт», протестировала в двух окружениях, отметила PASSED / FAILED - https://docs.google.com/spreadsheets/d/1s8PHQVNMvZQtte1EJE23Pb27t0_5h_BPhRg7ExarRmk/edit?gid=2010888140#gid=2010888140  
   завела баг-репорты - https://docs.google.com/spreadsheets/d/1scYr3Iw-_M18nqtuJO6_6ybLt-dx3ckIvVI86t2CPl8/edit?gid=1186534874#gid=1186534874
   
-- В Charles подменила ответы бэкенда для аэротакси (виды транспорта и расчёт стоимости/времени), настроила автоматические ответы, протестировала по чек-листу - https://docs.google.com/spreadsheets/d/1y9mtdFgFeyPZkr0-VPAEkoLJLPb9qrN8q57EI0HW5a0/edit?gid=0#gid=0 
-  завела баг-репорты - https://docs.google.com/spreadsheets/d/1scYr3Iw-_M18nqtuJO6_6ybLt-dx3ckIvVI86t2CPl8/edit?gid=1186534874#gid=1186534874
-  сделала скриншоты — https://drive.google.com/drive/folders/1YBZ0U9bLjhM1Fx1BU4rGTLkCCiGQGkh8
+- В Charles подменила ответы бэкенда для аэротакси (виды транспорта и расчёт стоимости/времени), настроила автоматические ответы, протестировала по чек-листу - https://docs.google.com/spreadsheets/d/1y9mtdFgFeyPZkr0-VPAEkoLJLPb9qrN8q57EI0HW5a0/edit?gid=0#gid=0
+    завела баг-репорты - https://docs.google.com/spreadsheets/d/1scYr3Iw-_M18nqtuJO6_6ybLt-dx3ckIvVI86t2CPl8/edit?gid=1186534874#gid=1186534874
+    сделала скриншоты — https://drive.google.com/drive/folders/1YBZ0U9bLjhM1Fx1BU4rGTLkCCiGQGkh8
   
 - Подготовила отчёт о проделанной работе с выводами о готовности продукта к релизу — https://docs.google.com/document/d/1U_0H5z0JeIwljahQx89zbbJ2e-42OIi4QITvoSyDHE0/edit?tab=t.0 
 
