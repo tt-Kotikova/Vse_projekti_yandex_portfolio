@@ -66,8 +66,9 @@
 
 Задание 4
 
-7. Оформила отчёт: https://docs.google.com/document/d/1ACPVfRqYZX_Xwe-ilPHaUWqLQ7T7nhy0G2fiFDiL7O8/edit?tab=t.k6bdp9tufj14 
-8. Составила список серых зон — https://docs.google.com/spreadsheets/d/1zezU0MGqtVWVL15pIwSzGJM13vZJSkm6IYl5472U0A4/edit?gid=1740548862#gid=1740548862
+Оформила отчёт: https://docs.google.com/document/d/1ACPVfRqYZX_Xwe-ilPHaUWqLQ7T7nhy0G2fiFDiL7O8/edit?tab=t.k6bdp9tufj14 
+
+Составила список серых зон — https://docs.google.com/spreadsheets/d/1zezU0MGqtVWVL15pIwSzGJM13vZJSkm6IYl5472U0A4/edit?gid=1740548862#gid=1740548862
 
 ## Инструменты
 Google Таблицы, Android Studio (эмулятор Honor 8), Google Документы, draw.io.
