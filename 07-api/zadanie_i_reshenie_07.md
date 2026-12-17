@@ -26,6 +26,7 @@
 
 
 Задание 2
+
 Составила чек-листы для четырёх эндпоинтов:
 
 - для службы доставки Привезем быстро POST /fast-delivery/v3.1.1/calculate-delivery.xml https://docs.google.com/spreadsheets/d/1B4UkFLWBzQmfQbLS_nigWh13o8lwaw9A5VOevIdn0RA/edit?gid=0#gid=0 
@@ -53,11 +54,14 @@ DELETE
 
 
 Завела баг-репорты по приоритетам: 
+
 критический - https://docs.google.com/spreadsheets/d/1o-wOVxvYKUO4vVtjOcvUiP49J9vf749OuGazM8QGfYk/edit?gid=1728168223#gid=1728168223 
+
 стандартный - https://docs.google.com/spreadsheets/d/1o-wOVxvYKUO4vVtjOcvUiP49J9vf749OuGazM8QGfYk/edit?gid=1202225588#gid=1202225588 
 
 
 Задание 3
+
 Локализация бага “Отсутствие обратной связи при отправке невалидной формы создания набора” показала, что баг находится на стороне фронтенда. Что происходит при воспроизведении этой ошибки:
 1. Регистрация нового пользователя происходит успешно, о чем сообщает ответ бэкэнда со статус-кодом 201
  
