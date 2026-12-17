@@ -39,16 +39,16 @@
 
 Провела тестирование через Postman, сохранила запросы в коллекции по методам:
 
-Задание 2 POST
+POST
  https://tortue2019-3528800.postman.co/workspace/%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0-%D0%90%D0%BA%D0%B8%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE's-Workspace~f5604038-cde6-4d82-8dff-b8f396920a6e/collection/55857186-58363130-3f52-44f6-9706-a8b5816f1e67?action=share&source=copy-link&creator=55857186 
 
-Задание 2 PUT
+PUT
  https://tortue2019-3528800.postman.co/workspace/%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0-%D0%90%D0%BA%D0%B8%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE's-Workspace~f5604038-cde6-4d82-8dff-b8f396920a6e/collection/55857186-03565de9-1ee1-4f53-95c7-5f9f7ea59b6e?action=share&creator=55857186&active-environment=55857186-ad909c13-e2cb-4aca-9478-6a6349ab7560 
 
-Задание 2 GET
+GET
  https://tortue2019-3528800.postman.co/workspace/%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0-%D0%90%D0%BA%D0%B8%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE's-Workspace~f5604038-cde6-4d82-8dff-b8f396920a6e/collection/55857186-8b6d6aca-e3f0-4f18-bc50-abd73fc753cb?action=share&creator=55857186&active-environment=55857186-ad909c13-e2cb-4aca-9478-6a6349ab7560 
 
-Задание 2 DELETE
+DELETE
  https://tortue2019-3528800.postman.co/workspace/%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0-%D0%90%D0%BA%D0%B8%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE's-Workspace~f5604038-cde6-4d82-8dff-b8f396920a6e/collection/55857186-a770a37e-19f7-4546-9485-422cbd08c3e9?action=share&creator=55857186&active-environment=55857186-ad909c13-e2cb-4aca-9478-6a6349ab7560 
 
 
